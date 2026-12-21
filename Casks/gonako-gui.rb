@@ -1,12 +1,12 @@
 cask "gonako-gui" do
-  version "3.8.13"
+  version "3.8.14"
 
   if Hardware::CPU.arm?
     url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-gui-#{version}-darwin-arm64.app.zip"
-    sha256 "6a5b8beafc90f9d84d8dbb24f18cd1e9d6199147aabbbe3e37ebe694f7e91c58"
+    sha256 "f7aa21c457bdee69c78a1a6199e37aa60c8fdb53316d74dc2bd989e9585c3dc2"
   else
     url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-gui-#{version}-darwin-amd64.app.zip"
-    sha256 "4d82499daac6488ed2dea4a9ff21079c68cc86a5c4153110c5296c952c6cc7d5"
+    sha256 "90658e0b43556492cff0d3b6ca342a6fbac54ed965aaea3858ebad0927b30063"
   end
 
   name "なでしこ3 (gonako-gui)"
