@@ -6,20 +6,20 @@ class Gonako < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-darwin-arm64.zip"
-      sha256 "03263168846044c874e2a2f5125d998234cbe87f8ab46c5e8a876be9866268a1"
+      sha256 "ca66ce63f4c837e243f674b36beead1f4d3bf1d73f11c4f5c7fd8e0639031445"
     else
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-darwin-amd64.zip"
-      sha256 "a828cd132c35ade7123f4fba2515a3068e6233546c4963795bb555b4323f64c8"
+      sha256 "e396727bfe91626f5a9243281c1e5eef15995f63e41d1cc8f4d8550e5cee61a4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-linux-arm64.zip"
-      sha256 "f57964581254435978ce50a4e79b4960c08e210332ee03ac7d30970f6f213a0e"
+      sha256 "d7a602ee05dec8acee5eeb95ffb51dbd5fe28249c2c927a048e856dfcd7d28a7"
     else
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-linux-amd64.zip"
-      sha256 "b1009564b0c198416a73aa08655c41df812ab63bb04c758f11a39aa330039991"
+      sha256 "c584292ba6d98db7bb369e5804b2e4d45b100eb86cd2111f674156935f441a1c"
     end
   end
 
