@@ -1,25 +1,25 @@
 class Gonako < Formula
   desc "日本語プログラミング言語 なでしこ3 (Go言語版)"
   homepage "https://github.com/kujirahand/nadesiko3go"
-  version "3.8.14"
+  version "3.8.15"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-darwin-arm64.zip"
-      sha256 "ca66ce63f4c837e243f674b36beead1f4d3bf1d73f11c4f5c7fd8e0639031445"
+      sha256 "54fa1fdf48b2b917ac819e524ee93e4c7559178c4df4dc88f1ff4d320db64f07"
     else
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-darwin-amd64.zip"
-      sha256 "e396727bfe91626f5a9243281c1e5eef15995f63e41d1cc8f4d8550e5cee61a4"
+      sha256 "a967ae5208c21d2f0c7910dfa288c0860a71668f3eb78c8483d98a225238634f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-linux-arm64.zip"
-      sha256 "d7a602ee05dec8acee5eeb95ffb51dbd5fe28249c2c927a048e856dfcd7d28a7"
+      sha256 "58129a7fd75110f38c7fdb05dd6b9d6a564bcf27ce388945d4972f2c16e99548"
     else
       url "https://github.com/kujirahand/nadesiko3go/releases/download/#{version}/gonako-#{version}-linux-amd64.zip"
-      sha256 "c584292ba6d98db7bb369e5804b2e4d45b100eb86cd2111f674156935f441a1c"
+      sha256 "f00850af336515525c10d6ccd81b4ba53adee32c81e57a5eebcd1ec057e3a980"
     end
   end
 
